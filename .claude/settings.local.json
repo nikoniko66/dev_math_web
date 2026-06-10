@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cp -r /Users/takumu/dev/pitari/. /Users/takumu/dev/math_website/)",
+      "Bash(cp /Users/takumu/dev/math_website/pitari-spec.md /tmp/pitari-spec-backup.md)",
+      "Bash(npm install *)",
+      "Bash(npx tsc *)",
+      "Bash(./node_modules/.bin/tsc *)",
+      "Bash(node *)",
+      "Bash(npm run *)",
+      "Skill(run)",
+      "Bash(chromium-cli *)",
+      "Bash(npx playwright *)",
+      "Bash(pkill -f \"next dev\")",
+      "Bash(curl -sf http://localhost:3000)",
+      "Bash(break)",
+      "Bash(gh auth *)",
+      "Bash(git config *)",
+      "Bash(git credential-osxkeychain *)",
+      "Bash(ssh -T git@github.com)",
+      "Bash(git add *)"
+    ]
+  }
+}
